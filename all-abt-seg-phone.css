@@ -1,0 +1,27 @@
+@media screen and (max-width: 450px) {
+    .container{
+        width: 100%;
+    }
+    .main-heading{
+        font-size: 30px;
+        margin: 0px 60px;
+    }
+    .written-content{
+        width: 100%;
+    }
+
+            /* flex section */
+    .interesting-things-flex{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    .flex-content{
+        margin: 0px 10px;
+    }
+    .div-heading{
+        color: brown;
+    }
+    .div-body{
+        color: blue;
+    }
+}
